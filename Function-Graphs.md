@@ -10,4 +10,4 @@ The following nodes do not require execute pins:
 * Get Variable
 * Constants
 
-Every other node requires an execute pin in order to establish flow. The numbers you see next to the execute pin graph line is the order it execute. You can have multiple connections going from the out pin, but you can only have one connection going to the in execute pin. The out execute pin is always on the right side of the node and the in execute pin is on the left side of the node.
+Every other node requires an execute pin in order to establish flow. The numbers you see next to the execute pin graph line is the order it will execute in. You can have multiple connections going from the out pin, but you can only have one connection going to the in execute pin. The out execute pin is always on the right side of the node and the in execute pin is on the left side of the node.
