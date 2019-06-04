@@ -2,12 +2,12 @@ All variables are case sensitive!
 
 Predefined Variables
 ---------------------
-* Rad2Deg
-* Deg2Rad
-* size
-* pos
-* PI
-* RandomSeed
+* Rad2Deg (Float)
+* Deg2Rad (Float)
+* size (Float2)
+* pos (Float2)
+* PI (Float)
+* RandomSeed (Float)
 
 Accessing Node Parameters
 ----------------------------
