@@ -1,6 +1,6 @@
 Function graphs have gone through quite a few changes.
 
-In the latest revision, not available on git yet, function graph nodes now have execute pins. As well as being able to create custom functions that can be called in any other function graph.
+In the latest revision, function graph nodes now have execute pins. As well as being able to create custom functions that can be called in any other function graph.
 
 What are Execute Pins?
 -----------------------
