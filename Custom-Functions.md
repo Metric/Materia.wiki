@@ -1,5 +1,3 @@
-*These features are not available on git yet.
-
 A custom function is a function graph that can be called from any other function graph.
 
 To create a custom function, make sure you are viewing the root graph. Select Edit-> Graph Settings. On the right parameters bar you will see a section called Custom Functions. Below it there is an add button. Click the add button to add a custom function to the graph. If you do not see an add button, then you are not on the root graph. Make sure the bread crumbs in the graph window only contains: Root. 
