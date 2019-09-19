@@ -6,6 +6,6 @@ Removing a Node Connection
 ---------------------------
 Alt + Left click on the desired input position
 
-Removing All Node Outputs
+Removing All Node Output Connections
 --------------------------
 Alt + Left click on the desired output position
