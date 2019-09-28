@@ -1,6 +1,6 @@
 Adding a New Gradient Position
 -------------------------------
-Double click anywhere in the gradient view
+Double click anywhere in the gradient preview
 
 Removing a Gradient Position
 ------------------------------
