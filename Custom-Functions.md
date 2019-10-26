@@ -30,4 +30,4 @@ To call a custom function in a function graph, just drag and drop a Call Functio
 
 Examples
 ---------
-To see a working example of all of the above + a for loop. Please open the Perlin Noise.mtg from the examples folder, or from the Patterns folder in the shelf.
+To see a working example of all of the above + a for loop. Please open the FBM-Perlin.mtg from the examples folder, or from the Patterns folder in the shelf.
